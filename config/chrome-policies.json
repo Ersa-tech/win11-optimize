@@ -1,0 +1,33 @@
+{
+  "policyPath": "HKLM:\\SOFTWARE\\Policies\\Google\\Chrome",
+  "keepUpdatesWorking": true,
+  "deleteOnDeviceModelFolder": true,
+  "policies": {
+    "GeminiSettings": 1,
+    "GenAiDefaultSettings": 2,
+    "GenAILocalFoundationalModelSettings": 1,
+    "TabOrganizerSettings": 2,
+    "HelpMeWriteSettings": 2,
+    "HistorySearchSettings": 2,
+    "CreateThemesSettings": 2,
+    "DevToolsGenAiSettings": 2,
+    "AutofillPredictionSettings": 2,
+    "TabCompareSettings": 2,
+    "ShoppingListEnabled": 0,
+    "PromotionsEnabled": 0,
+    "PromotionalTabsEnabled": 0,
+    "MetricsReportingEnabled": 0,
+    "UrlKeyedAnonymizedDataCollectionEnabled": 0,
+    "SpellCheckServiceEnabled": 0,
+    "SearchSuggestEnabled": 1,
+    "BackgroundModeEnabled": 0,
+    "StartupBoostEnabled": 0,
+    "HighEfficiencyModeEnabled": 1,
+    "PrivacySandboxPromptEnabled": 0,
+    "PrivacySandboxAdTopicsEnabled": 0,
+    "PrivacySandboxSiteEnabledAdsEnabled": 0,
+    "PrivacySandboxAdMeasurementEnabled": 0,
+    "LensOverlaySettings": 1,
+    "NTPCardsVisible": 0
+  }
+}

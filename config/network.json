@@ -1,0 +1,27 @@
+{
+  "preferredAdapterPattern": "Realtek",
+  "dns": [
+    "1.1.1.1",
+    "1.0.0.1",
+    "2606:4700:4700::1111",
+    "2606:4700:4700::1001"
+  ],
+  "dnsTestHost": "one.one.one.one",
+  "pnpCapabilities": 24,
+  "restartAdapter": true,
+  "advancedProperties": {
+    "*EEE": "0",
+    "EEE": "0",
+    "AdvancedEEE": "0",
+    "EnableGreenEthernet": "0",
+    "GigaLite": "0",
+    "PowerSavingMode": "0",
+    "EnablePME": "0",
+    "*SelectiveSuspend": "0",
+    "*InterruptModeration": "0",
+    "*FlowControl": "0",
+    "*SpeedDuplex": "0",
+    "S5WakeOnLan": "0",
+    "WolShutdownLinkSpeed": "2"
+  }
+}

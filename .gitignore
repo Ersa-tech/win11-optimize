@@ -1,0 +1,13 @@
+# Logs and local downloads
+*.log
+*.log.txt
+pc-setup-dl/
+downloads/
+.vscode/
+.idea/
+*.zip
+
+# Machine-specific overrides (keep these out of the repo)
+config/local.json
+config/*.local.json
+personal/

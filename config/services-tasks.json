@@ -1,0 +1,117 @@
+{
+  "disableServices": [
+    "DiagTrack",
+    "dmwappushservice",
+    "Fax",
+    "RetailDemo",
+    "MapsBroker",
+    "Spooler",
+    "RemoteRegistry"
+  ],
+  "disableSysMainOnSsd": true,
+  "manualServices": [
+    "bthserv",
+    "BTAGService",
+    "BthAvctpSvc",
+    "PhoneSvc",
+    "lfsvc",
+    "WerSvc",
+    "TrkWks",
+    "InventorySvc",
+    "WpcMonSvc"
+  ],
+  "stopIfSetToManual": [
+    "bthserv",
+    "BTAGService",
+    "BthAvctpSvc",
+    "lfsvc"
+  ],
+  "delayedAutoServices": [
+    "WSearch"
+  ],
+  "neverTouchServices": [
+    "WinDefend",
+    "Sense",
+    "WdNisSvc",
+    "wuauserv",
+    "UsoSvc",
+    "WaaSMedicSvc",
+    "InstallService",
+    "ClipSVC",
+    "Audiosrv",
+    "AudioEndpointBuilder",
+    "Dhcp",
+    "Dnscache",
+    "NlaSvc",
+    "netprofm",
+    "nsi",
+    "vgc",
+    "vgk",
+    "NVIDIA Display Container LS"
+  ],
+  "disableTasks": [
+    {
+      "path": "\\Microsoft\\Windows\\Application Experience\\",
+      "name": "Microsoft Compatibility Appraiser"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Application Experience\\",
+      "name": "Microsoft Compatibility Appraiser Exp"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Application Experience\\",
+      "name": "ProgramDataUpdater"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Application Experience\\",
+      "name": "MareBackup"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+      "name": "Consolidator"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+      "name": "UsbCeip"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+      "name": "KernelCeipTask"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Feedback\\Siuf\\",
+      "name": "DmClient"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Feedback\\Siuf\\",
+      "name": "DmClientOnScenarioDownload"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Windows Error Reporting\\",
+      "name": "QueueReporting"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Autochk\\",
+      "name": "Proxy"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\DiskDiagnostic\\",
+      "name": "Microsoft-Windows-DiskDiagnosticDataCollector"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Maps\\",
+      "name": "MapsUpdateTask"
+    },
+    {
+      "path": "\\Microsoft\\Windows\\Maps\\",
+      "name": "MapsToastTask"
+    }
+  ],
+  "disableTaskNamePatterns": [
+    "^NvTm",
+    "NvTelemetry",
+    "NvProfileUpdater",
+    "OfficeTelemetry"
+  ],
+  "disableSoftLandingTasks": true
+}

@@ -1,0 +1,6 @@
+{
+  "downloadUrl": "https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack46.zip",
+  "setupExe64": "VBCABLE_Setup_x64.exe",
+  "setupExe32": "VBCABLE_Setup.exe",
+  "deviceNamePattern": "CABLE"
+}

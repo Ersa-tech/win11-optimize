@@ -1,0 +1,43 @@
+{
+  "removeChatGPTDesktop": false,
+  "shareXPrintScreenAndStartup": true,
+  "everythingTrayStartup": true,
+  "replaceTaskManagerWithSystemInformer": true,
+  "disableAutoStartNamePatterns": [
+    "MicrosoftEdgeAutoLaunch",
+    "Steam",
+    "Teams",
+    "Copilot",
+    "EpicGames",
+    "Spotify",
+    "Discord",
+    "Claude",
+    "Anthropic",
+    "NVIDIA",
+    "NvBackend",
+    "NvApp"
+  ],
+  "removeBuiltInIfReplaced": [
+    { "id": "ShareX.ShareX", "appx": "Microsoft.ScreenSketch" },
+    { "id": "Notepad++.Notepad++", "appx": "Microsoft.WindowsNotepad" },
+    { "id": "Qalculate.Qalculate", "appx": "Microsoft.WindowsCalculator" },
+    { "id": "shinchiro.mpv", "appx": "Microsoft.ZuneMusic" },
+    { "id": "shinchiro.mpv", "appx": "Microsoft.ZuneVideo" }
+  ],
+  "winget": [
+    { "id": "Google.Chrome", "name": "Google Chrome" },
+    { "id": "AgileBits.1Password", "name": "1Password" },
+    { "id": "OBSProject.OBSStudio", "name": "OBS Studio" },
+    { "id": "Valve.Steam", "name": "Steam" },
+    { "id": "Nvidia.NVIDIAApp", "name": "NVIDIA App" },
+    { "id": "ShareX.ShareX", "name": "ShareX" },
+    { "id": "Notepad++.Notepad++", "name": "Notepad++" },
+    { "id": "Qalculate.Qalculate", "name": "Qalculate!" },
+    { "id": "DuongDieuPhap.ImageGlass", "name": "ImageGlass" },
+    { "id": "Anthropic.Claude", "name": "Claude" },
+    { "id": "shinchiro.mpv", "name": "mpv" },
+    { "id": "M2Team.NanaZip", "name": "NanaZip" },
+    { "id": "WinsiderSS.SystemInformer", "name": "System Informer" },
+    { "id": "voidtools.Everything", "name": "Everything" }
+  ]
+}
